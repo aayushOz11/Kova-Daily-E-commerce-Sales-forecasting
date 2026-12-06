@@ -1,0 +1,52 @@
+{
+  "KD-GREENS": {
+    "acquisition": {
+      "beta": 0.835,
+      "se_beta": 0.079,
+      "sigma": 0.167,
+      "pooled_with_hero": false,
+      "days_used": 730,
+      "max_spend_seen": 4305,
+      "cac_at_10k": 41.04,
+      "cac_at_20k": 46.01,
+      "cac_at_30k": 49.2,
+      "cac_at_2_4k": 32.42
+    },
+    "retention": {
+      "a": 1.643,
+      "b": 3.594,
+      "pooled_with_hero": false,
+      "renewals_observed": 24,
+      "churn_first_renewal": 0.314,
+      "churn_sixth_renewal": 0.161,
+      "still_active_after_6": 0.216
+    },
+    "skip_rate": 0.074,
+    "units_per_one_time_order": 1.3
+  },
+  "KD-SLEEP": {
+    "acquisition": {
+      "beta": 0.73,
+      "se_beta": 0.018,
+      "sigma": 0.126,
+      "pooled_with_hero": true,
+      "days_used": 60,
+      "max_spend_seen": 18867,
+      "cac_at_10k": 19.81,
+      "cac_at_20k": 23.88,
+      "cac_at_30k": 26.64,
+      "cac_at_2_4k": 13.48
+    },
+    "retention": {
+      "a": 1.614,
+      "b": 3.471,
+      "pooled_with_hero": true,
+      "renewals_observed": 2,
+      "churn_first_renewal": 0.317,
+      "churn_sixth_renewal": 0.16,
+      "still_active_after_6": 0.214
+    },
+    "skip_rate": 0.067,
+    "units_per_one_time_order": 1.2
+  }
+}
